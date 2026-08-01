@@ -1,0 +1,3 @@
+experiment_group,interaction_count,regeneration_rate,avg_latency_ms,regenerated_count
+control,49950,0.1405,2171.6,7017.0
+treatment,50050,0.0994,2175.7,4973.0
